@@ -1,0 +1,98 @@
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:25px 0;
+  position:relative;
+  z-index:1000;
+}
+
+.logo{
+  font-size:30px;
+  font-weight:800;
+  color:#03115a;
+}
+
+.nav{
+  display:flex;
+  gap:35px;
+}
+
+.nav a{
+  text-decoration:none;
+  color:#03115a;
+  font-size:14px;
+  font-weight:600;
+}
+
+.icons{
+  display:flex;
+  gap:20px;
+  color:#03115a;
+  cursor:pointer;
+}
+
+.hamburger{
+  display:none;
+  font-size:28px;
+  color:#03115a;
+  cursor:pointer;
+}
+
+.mobile-menu{
+  position:fixed;
+  top:0;
+  right:-100%;
+  width:280px;
+  height:100vh;
+  background:#03115a;
+  display:flex;
+  flex-direction:column;
+  padding:100px 30px;
+  gap:25px;
+  transition:.4s;
+  z-index:1001;
+}
+
+.mobile-menu.active{
+  right:0;
+}
+
+.mobile-menu a{
+  color:#fff;
+  text-decoration:none;
+}
+
+.close-btn{
+  position:absolute;
+  top:20px;
+  right:20px;
+  color:#fff;
+  cursor:pointer;
+  font-size:28px;
+}
+
+.overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.5);
+  opacity:0;
+  visibility:hidden;
+  transition:.3s;
+}
+
+.overlay.active{
+  opacity:1;
+  visibility:visible;
+}
+
+@media(max-width:768px){
+  .nav,
+  .icons{
+    display:none;
+  }
+
+  .hamburger{
+    display:block;
+  }
+}

@@ -1,0 +1,51 @@
+.lead-form-section{
+  padding:80px 0;
+}
+
+.lead-form-box{
+  background:#fff;
+  max-width:900px;
+  margin:auto;
+  padding:50px;
+  border-radius:30px;
+  text-align:center;
+}
+
+.lead-form{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
+.lead-form input,
+.lead-form textarea{
+  width:100%;
+  padding:18px;
+  border:1px solid #dbe2ea;
+  border-radius:15px;
+}
+
+.lead-form textarea{
+  grid-column:span 2;
+  height:140px;
+}
+
+.lead-form button{
+  grid-column:span 2;
+  padding:18px;
+  border:none;
+  background:#1d6dff;
+  color:#fff;
+  border-radius:50px;
+}
+
+@media(max-width:768px){
+  .lead-form{
+    grid-template-columns:1fr;
+  }
+
+  .lead-form textarea,
+  .lead-form button{
+    grid-column:span 1;
+  }
+}

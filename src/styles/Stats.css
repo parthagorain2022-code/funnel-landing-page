@@ -1,0 +1,29 @@
+.stats{
+  margin-top:-70px;
+  position:relative;
+  z-index:5;
+}
+
+.stats-card{
+  background:#fff;
+  padding:35px;
+  border-radius:25px;
+  box-shadow:0 20px 60px rgba(0,0,0,.1);
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:30px;
+}
+
+.stat{
+  text-align:center;
+}
+
+.stat h3{
+  font-size:28px;
+}
+
+@media(max-width:768px){
+  .stats-card{
+    grid-template-columns:1fr;
+  }
+}
